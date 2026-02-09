@@ -1,0 +1,31 @@
+query ListUsers($limit: Int) {
+    listUsers(limit: $limit) {
+        id
+        name
+        email
+        avatar
+        createdAt
+    }
+}
+
+query GetUser($id: ID!) {
+    getUser(id: $id) {
+        id
+        name
+        email
+        avatar
+        createdAt
+    }
+}
+
+mutation CreateUser($input: CreateUserInput!) {
+    createUser(input: $input)
+}
+
+mutation UpdateUser($input: UpdateUserInput!) {
+    updateUser(input: $input)
+}
+
+mutation DeleteUser($input: DeleteUserInput!) {
+    deleteUser(input: $input)
+}

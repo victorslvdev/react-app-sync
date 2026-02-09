@@ -1,0 +1,13 @@
+schema:
+    - ${VITE_GRAPHQL_ENDPOINT}:
+          headers:
+              x-api-key: ${VITE_GRAPHQL_API_KEY}
+
+documents: src/graphql/operations/**/*.graphql
+
+generates:
+    src/graphql/schema.ts:
+        plugins:
+            - typescript
+            - typescript-operations
+            - typed-document-node

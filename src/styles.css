@@ -1,0 +1,11 @@
+@import 'tailwindcss' layer(tailwind);
+@import 'primereact/resources/themes/lara-dark-amber/theme.css'
+    layer(primereact);
+
+@config '../tailwind.config.ts';
+
+@layer tailwind, primereact;
+
+body {
+    @apply min-h-screen overflow-scroll overflow-x-auto bg-linear-to-br from-[#18202d] to-[#121821];
+}
